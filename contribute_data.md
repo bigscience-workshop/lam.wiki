@@ -98,11 +98,11 @@ Writing a dataset script is outlined in the datasets library [documentation](htt
 
 The steps for doing this are as follows: 
 
-- 1. Make sure you have joined the biglam organization on the Hub
-- 2. Create your data loading script. It is usually easier to develop this on a local machine so you can test the script as you work on it.
-- 3. Once you have a script ready, create a repository for that script. Try and choose a descriptive name for the dataset. If there is an existing dataset name, it makes sense to match closely to the existing name
-- 4. Upload your dataset script to the repository you just created. You should make sure you name the dataset script the same name as the repository you created. This is so that the datasets library will correctly load data from this repository. For example, if you have a repository `biglam/metadata_quality`, you should name the dataset loading script `metadata_quality.py` 
-- 5. Once you have made your public, it's a good idea to test that everything loads correctly 
+1. Make sure you have joined the biglam organization on the Hub 
+2. Create your data loading script. It is usually easier to develop this on a local machine so you can test the script as you work on it. 
+3. Once you have a script ready, create a repository for that script. Try and choose a descriptive name for the dataset. If there is an existing dataset name, it makes sense to match closely to the existing name
+4. Upload your dataset script to the repository you just created. You should make sure you name the dataset script the same name as the repository you created. This is so that the datasets library will correctly load data from this repository. For example, if you have a repository `biglam/metadata_quality`, you should name the dataset loading script `metadata_quality.py` 
+5. Once you have made your public, it's a good idea to test that everything loads correctly 
 
 It can also be helpful to look at other scripts to understand better how to structure your dataset script. Some examples are listed below:
 
