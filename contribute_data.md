@@ -3,7 +3,7 @@
 For this sprint, we are adding datasets in two parts:
 
 - suggesting a dataset 
-- making that dataset available via the [Hugging Face Datasets Hub](https://huggingface.co/datasets). 
+- making the suggested dataset available via the [Hugging Face Datasets Hub](https://huggingface.co/datasets). 
 
 It is not required to be involved in both parts of this for each dataset. For example, you can suggest a dataset and not add it, or you could make available a dataset you didn't initially suggest. 
 
