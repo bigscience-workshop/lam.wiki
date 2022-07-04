@@ -22,7 +22,7 @@ There is often information known to the Library, Archive, and Museum staff invol
 - Limitations to the source collection, for example, if your institution doesn’t collect certain types of material (especially if this might not be obvious to an external user) 
 - (Systematic) gaps in metadata associated with a collection 
 
-Some of this knowledge may already be available via existing documentation. Publications associated with a dataset may also give additional context to its construction. However, there may be other knowledge about a dataset and its structure that only you and your colleagues are familiar with. Documenting this is a super valuable contribution to a [Dataset cards](https://huggingface.co/docs/hub/datasets-cards. 
+Some of this knowledge may already be available via existing documentation. Publications associated with a dataset may also give additional context to its construction. However, there may be other knowledge about a dataset and its structure that only you and your colleagues are familiar with. Documenting this is a super valuable contribution to a [Dataset cards](https://huggingface.co/docs/hub/datasets-cards).  
 
 
 
