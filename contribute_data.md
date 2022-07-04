@@ -52,7 +52,7 @@ If you need some inspiration on where to look for suitable datasets, you
 can check out this discussion thread which points to some possible
 places you might discover potential datasets for inclusion. <!-- TODO discussion thread link -->
 
-## Uploading data to the Hugging Face Hub
+## Making datasets available via the Hugging Face Hub
 
 You can also contribute to making data available via the Hugging Face Hub. The overall steps for doing this are:
 
@@ -77,12 +77,12 @@ To add datasets to the LAM org, you will need to become a member:
 -   If it isn't yet an issue for this dataset you should first create one. This is so we can track datasets 
 -   Assign yourself to this dataset. This lets other people know you are working on this dataset. You can do this by commenting `#selfassign` in the issue for that dataset.
 
-### Making datasets available via the Hugging Face Hub 
+## Making datasets available via the Hugging Face Hub 
 
 There are a few different ways of making datasets available via the Hugging Face Hub. The best approach will depend on the dataset you are
 adding.
 
-### Upload files directly to the Hugging Face Hub 
+### Uploading files directly to the Hugging Face Hub 
 
 The datasets library has support for many file types out of the box. If your dataset is one of these formats, the easiest way to share this data is to upload the files directly. The supported formats include CSV, JSON, JSON lines, text lines, and Parquet.
 
