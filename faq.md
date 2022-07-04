@@ -2,6 +2,28 @@
 
 Below we try and address some questions you might have. If there is a question that isn't covered below, please feel free to ask in the [discussions](https://github.com/bigscience-workshop/lam/discussions) forum 🤗
 
+## What is the datasets Hub?
+
+> The Hugging Face Hub is a platform with over 50K models, 5K datasets, and 5K demos in which people can easily collaborate in their ML workflows. The Hub works as a central place where anyone can share, explore, discover, and experiment with open-source Machine Learning.
+
+We are focusing particularly on the datasets part of the Hub which is:
+> home to over 5,000 datasets in more than 100 languages that can be used for a broad range of tasks across NLP, Computer Vision, and Audio. The Hub makes it simple to find, download, and upload datasets. Datasets are accompanied by extensive documentation in the form of [Dataset Cards](https://huggingface.co/docs/hub/models-cards) and [Dataset Preview](https://huggingface.co/docs/hub/datasets-overview#datasets-on-the-hub) to let you explore the data directly in your browser. While many datasets are public, [organizations](https://huggingface.co/docs/hub/organizations) and individuals can create private datasets to comply with licensing or privacy issues. You can learn more about [Datasets here on Hugging Face Hub documentation](https://huggingface.co/docs/hub/datasets-overview).
+
+Our goal in the hackathon is to increase the number of Library, Archive, and Museum datasets in the Hub 🚀 
+
+## What is the datasets library?
+
+> The [🤗 datasets](https://huggingface.co/docs/datasets/index) library allows you to programmatically interact with the datasets, so you can easily use datasets from the Hub in your projects. With a single line of code, you can access the datasets; even if they are so large they don’t fit in your computer, you can use streaming to efficiently access the data.
+
+This means it is often possible to grab a dataset by simply calling `load_dataset` and the ID of the dataset:
+
+```python
+ds = load_dataset('blbooks')
+```
+
+We believe that the combination of the Hub and the [🤗 datasets](https://huggingface.co/docs/datasets/index) library is a powerful one for making LAM datasets more easily accessible, particularly for machine learning and other forms of computational research. 
+
+
 ## Are you only interested in textual data?
 
 No, while [BigScience](https://bigscience.huggingface.co/) focuses on training large language models, the [datasets Hub](https://huggingface.co/datasets) includes tabular, image, and audio datasets. Some datasets may also include a mix of modalities. 
