@@ -40,3 +40,6 @@ Dataset (and model) repostiroie on  Hugging Face Hub has a community tab that al
 <img width="601" alt="Screenshot 2022-07-04 at 16 44 41" src="https://user-images.githubusercontent.com/8995957/177186675-c2bb28de-bfd6-44c8-9239-b64efd3b7e97.png">
 
 If you want to make a suggested addition or change to some of the documentation for a dataset it's suggested to use a pull request to propose this change. 
+
+<img width="599" alt="Screenshot 2022-07-04 at 17 14 21" src="https://user-images.githubusercontent.com/8995957/177190818-37cd05eb-09c9-46f0-b506-6b32ee3a6369.png">
+
