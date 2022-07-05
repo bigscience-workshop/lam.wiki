@@ -66,30 +66,30 @@ You can also contribute to making data available via the Hugging Face Hub. The o
 
 The following sections discuss these steps in more detail. 
 
-### Became a contributor to the LAM hackathon datasets org 
+### 1. Became a contributor to the LAM hackathon datasets org 
 
 To add datasets to the LAM org, you will need to become a member:
 
 -   Make sure you have an account for Hugging Face. If you don't, you will need to [join](https://huggingface.co/join)
 -   Request to join the [biglam](https://huggingface.co/biglam) organization. We'll use this as the initial place to collect datasets. 
 
-### Choose a dataset to work on 
+### 2. Choose a dataset to work on 
 
 -   Decide on which dataset you want to work on from the [project board](https://github.com/orgs/bigscience-workshop/projects/8/views/1?query=is%3Aopen+sort%3Aupdated-desc)
 -   If there isn't yet an issue for a dataset you want to add, you should first create an issue. Following the steps above. This is so we can track datasets 
 -   Assign yourself to this dataset. This lets other people know you are working on this dataset. You can do this by commenting `#selfassign` in the issue for that dataset. 
 <!--add screenshot-->
 
-## Making datasets available via the Hugging Face Hub 
+## 3. Make the dataset available via the Hugging Face Hub 
 
 There are a few different ways of making datasets available via the Hugging Face Hub. The best approach will depend on the dataset you are
 adding.
 
-### Uploading files directly to the Hugging Face Hub 
+### 4(a). Uploading files directly to the Hugging Face Hub 
 
 The datasets library has support for many file types out of the box. If your dataset is one of these formats, the easiest way to share this data is to upload the files directly. The supported formats include CSV, JSON, JSON lines, text lines, and Parquet.
 
-### Creating a dataset loading script 
+### 4(b). Creating a dataset loading script 
 
 There are some situations where you may not want to share files directly inside the Hugging Face Hub. These include:
 
@@ -120,8 +120,8 @@ This allows someone to work with the data even if it is too large to fit onto th
 For some datasets, it is pretty easy to make them streamable, but for others, it can be a bit more tricky. 
 If you get stuck with this, feel free to ask for help in the issue tracking the dataset you are working on.
 
-### Document your dataset 
+### 5. Document your dataset 
 
 
-### Ask for a review 
+### 6. Ask for a review 
 
