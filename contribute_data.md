@@ -1,6 +1,6 @@
 # How to add data
 
-For this sprint, we are adding datasets in two parts:
+For this hackathon, we are adding datasets in two parts:
 
 - suggesting a dataset 
 - making the suggested dataset available via the [Hugging Face Datasets Hub](https://huggingface.co/datasets). 
@@ -9,15 +9,14 @@ It is not required to be involved in both parts of this for each dataset. For ex
 
 ## Suggesting a dataset
 
-The first way in which you can help is to suggest datasets that you
-think would make a good candidate for inclusion in the Hugging Face Hub.
+The first way in which you can help is to suggest datasets that you think would make a good candidate for inclusion in the Hugging Face Hub.
 
 To do this, the overall steps are: 
 
-- Checking that the dataset isn't already in the Hub 
-- Isn't already being tracked as part of this sprint 
-- Deciding if you think it's suitable for sharing.
-- Creating an issue for the dataset 
+- Check that the dataset isn't already in the Hub 
+- Check that the dataset isn't already being tracked as part of this hackathon  
+- Decide whether the dataset is suitable for sharing.
+- Create an issue for the dataset 
 
 ### What kind of data is suitable for sharing via the Hub?
 
@@ -38,25 +37,28 @@ but it could still be of interest, feel free to suggest it.
 
 ### How to submit a candidate dataset 
 
-For this sprint, we are using GitHub issues to propose new datasets. To open an issue, you will need a GitHub account if you don't already have an account, please [singup](https://github.com/signup) first. 
+For this hackathon, we are using GitHub issues to propose new datasets. To open an issue, you will need a GitHub account if you don't already have an account, please [singup](https://github.com/signup) first. 
 
-To suggest a dataset for inclusion in the sprint, use the [add dataset issue template](https://github.com/bigscience-workshop/lam/issues/new?assignees=&labels=candidate-dataset&template=add_dataset.yml&title=Add+dataset%3A+%5Bdataset_name_in_snake_case%5D). This issue template includes a basic form which captures some important information about the dataset. 
+You can check the [project board](https://github.com/orgs/bigscience-workshop/projects/8/views/1?query=is%3Aopen+sort%3Aupdated-desc) for an overview of datasets that are already submitted as part of the hackathon.
+
+To suggest a dataset for inclusion in the hackathon, use the [add dataset issue template](https://github.com/bigscience-workshop/lam/issues/new?assignees=&labels=candidate-dataset&template=add_dataset.yml&title=Add+dataset%3A+%5Bdataset_name_in_snake_case%5D).
+This issue template includes a basic form that captures some important information about the dataset. 
 
 <img width="962" alt="Screenshot 2022-07-01 at 16 48 01" src="https://user-images.githubusercontent.com/8995957/176927850-7a0ee584-7557-496b-861d-8464425f1d2b.png">
 
-When you submit a candidate dataset through this issue template, it will be assigned the tag `candidate-dataset.`. One of the organizers will check if this dataset is suitable for sharing and clarify any issues before moving it to the project board we use to track datasets that we want to make available via the Hub. 
+When you submit a candidate dataset through this issue template, it will be assigned the tag `candidate-dataset.`. 
+One of the organizers will check if this dataset is suitable for sharing and clarify any issues before moving it to the project board we use to track datasets that we want to make available via the Hub. 
 
 #### Need some inspiration?
 
-If you need some inspiration on where to look for suitable datasets, you
-can check out this discussion thread which points to some possible
+If you need some inspiration on where to look for suitable datasets, you can check out this discussion thread which points to some possible
 places you might discover potential datasets for inclusion. <!-- TODO discussion thread link -->
 
 ## Making datasets available via the Hugging Face Hub
 
 You can also contribute to making data available via the Hugging Face Hub. The overall steps for doing this are:
 
-- claim the dataset from the project board <!-- TODO add project board link -->
+- "claim" the dataset from the [project board](https://github.com/orgs/bigscience-workshop/projects/8/views/1?query=is%3Aopen+sort%3Aupdated-desc)
 - make the data available via the Hub. The two main ways of doing this are:
     - directly sharing the files via the Hub 
     - writing a dataset script 
@@ -64,18 +66,19 @@ You can also contribute to making data available via the Hugging Face Hub. The o
 
 The following sections discuss these steps in more detail. 
 
-### Became a contributor to the LAM sprint datasets org 
+### Became a contributor to the LAM hackathon datasets org 
 
 To add datasets to the LAM org, you will need to become a member:
 
 -   Make sure you have an account for Hugging Face. If you don't, you will need to [join](https://huggingface.co/join)
--   Use this link to add yourself to the [biglam organization](https://huggingface.co/biglam) <!-- TODO add link -->
+-   Request to join the [biglam](https://huggingface.co/biglam) organization. We'll use this as the initial place to collect datasets. 
 
 ### Choose a dataset to work on 
 
--   Decide on which dataset you want to work on from the datasets overview tab <!-- TODO add link -->
--   If it isn't yet an issue for this dataset you should first create one. This is so we can track datasets 
--   Assign yourself to this dataset. This lets other people know you are working on this dataset. You can do this by commenting `#selfassign` in the issue for that dataset.
+-   Decide on which dataset you want to work on from the [project board](https://github.com/orgs/bigscience-workshop/projects/8/views/1?query=is%3Aopen+sort%3Aupdated-desc)
+-   If there isn't yet an issue for a dataset you want to add, you should first create an issue. Following the steps above. This is so we can track datasets 
+-   Assign yourself to this dataset. This lets other people know you are working on this dataset. You can do this by commenting `#selfassign` in the issue for that dataset. 
+<!--add screenshot-->
 
 ## Making datasets available via the Hugging Face Hub 
 
@@ -94,15 +97,15 @@ There are some situations where you may not want to share files directly inside 
 - When you want to provide different 'configurations' for loading your data, for example, allows loading only a subset of the data.
 - When the data is already available in a different repository, and you want to use that as the source for loading data.
 
-Writing a dataset script is outlined in the datasets library [documentation](https://huggingface.co/docs/datasets/dataset_script). For the datasets for this sprint, we will create a repository under the sprint organization and upload our scripts there.
+Writing a dataset script is outlined in the datasets library [documentation](https://huggingface.co/docs/datasets/dataset_script). For the datasets for this hackathon, we will create a repository under the hackathon organization and upload our scripts there.
 
 The steps for doing this are as follows: 
 
-1. Make sure you have joined the biglam organization on the Hub 
+1. Make sure you have joined the [biglam organization](https://huggingface.co/biglam) on the Hugging Face Hub 
 2. Create your data loading script. It is usually easier to develop this on a local machine so you can test the script as you work on it. 
 3. Once you have a script ready, create a repository for that script. Try and choose a descriptive name for the dataset. If there is an existing dataset name, it makes sense to match closely to the existing name
 4. Upload your dataset script to the repository you just created. You should make sure you name the dataset script the same name as the repository you created. This is so that the datasets library will correctly load data from this repository. For example, if you have a repository `biglam/metadata_quality`, you should name the dataset loading script `metadata_quality.py` 
-5. Once you have made your public, it's a good idea to test that everything loads correctly 
+5. Once you have uploaded your dataset to the hub, it's a good idea to test that everything loads correctly 
 
 It can also be helpful to look at other scripts to understand better how to structure your dataset script. Some examples are listed below:
 
@@ -117,4 +120,8 @@ This allows someone to work with the data even if it is too large to fit onto th
 For some datasets, it is pretty easy to make them streamable, but for others, it can be a bit more tricky. 
 If you get stuck with this, feel free to ask for help in the issue tracking the dataset you are working on.
 
+### Document your dataset 
+
+
+### Ask for a review 
 
