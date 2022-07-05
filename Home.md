@@ -1,4 +1,6 @@
-🌸 Welcome to the BigLAM wiki! 🌸
+# BigLAM Sprint
 
-We are using this wiki to document different activities taking place as part of the BigLAM datasets hackathon. 
+> :hugs: Hugging Face x :cherry_blossom: BigScience initiative to create an open source, community resource of LAM datasets.
+
+
 
