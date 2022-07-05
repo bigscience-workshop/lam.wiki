@@ -110,10 +110,10 @@ The steps for doing this are as follows:
 It can also be helpful to look at other scripts to understand better how to structure your dataset script. Some examples are listed below:
 
 Example data loading scripts <!-- populate  fully --> 
-- Image data: 
-- XML https://github.com/huggingface/datasets/blob/master/datasets/bnl_newspapers/bnl_newspapers.py
-- CSV https://github.com/huggingface/datasets/blob/master/datasets/amazon_polarity/amazon_polarity.py]{.underline}](https://github.com/huggingface/datasets/blob/master/datasets/amazon_polarity/amazon_polarity.py
-- Text https://github.com/huggingface/datasets/blob/master/datasets/conll2003/conll2003.py
+- CSV https://github.com/huggingface/datasets/blob/master/datasets/amazon_polarity/amazon_polarity.py
+- Text: https://github.com/huggingface/datasets/blob/master/datasets/conll2003/conll2003.py
+- XML: https://github.com/huggingface/datasets/blob/master/datasets/bnl_newspapers/bnl_newspapers.py
+- Image: https://huggingface.co/datasets/cats_vs_dogs/blob/main/cats_vs_dogs.py
 
 It can be beneficial to make large datasets [streamable](https://huggingface.co/docs/datasets/stream). 
 This allows someone to work with the data even if it is too large to fit onto their machine.
@@ -122,6 +122,13 @@ If you get stuck with this, feel free to ask for help in the issue tracking the 
 
 ### 5. Document your dataset 
 
+It is important to document your dataset as part of making it available via the hub. This documentation makes it easier for others to understand what the dataset includes, how it was created, and its strengths and weaknesses. We suggest at a minimum adding the following information to the documentation for a dataset:
+
+- the source of the dataset
+- a description of the tasks it could be (potentially) used for
+- any important biases or limitations 
+
+Please see the [contributing documentation](https://github.com/bigscience-workshop/lam/wiki/contribute_documentation) page for more discussion of how to create documentation for your dataset. 
 
 ### 6. Ask for a review 
 
