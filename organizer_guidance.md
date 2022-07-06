@@ -25,16 +25,15 @@ This is a basic checklist of things to consider when approving a `candidate-data
 
 Once you are satisfied that a `candidate-dataset` is suitable for inclusion you can move it to the project board by removing the `candidate-dataset` label and assigning the `dataset` label. This will add it to the project board for datasets. 
 
-## How datasets are 'claimed' 
+## Assigning datasets to work on
 
+Participants of the hackathon who want to work on a particular dataset will use the `#self-assign` command to 'claim' that dataset. We will encourage people to work on only one dataset at a time so we don't end up with too many unfinished datasets that are not available for others to work on. 
 
+## Asking for help 
+
+Participants can ask for help by commenting `#help-wanted` on their issue. You can use this [filter](https://github.com/bigscience-workshop/lam/issues?q=is%3Aopen+label%3A%22help+wanted%22+sort%3Acreated-asc) to find issues asking for help sorted by oldest first. 
 
 ## Reviewing uploaded datasets
 
-
-
-- data
-- scripts
-- docs 
 
 
