@@ -4,15 +4,22 @@ This guidance is intended for people involved in organizing the hackathon. It ai
 
 ## Reviewing candidate datasets 
 
-When a participant wants to add a new dataset as part of the sprint they will use the issue the [add dataset issue template](https://github.com/bigscience-workshop/lam/issues/new?assignees=&labels=candidate-dataset&template=add_dataset.yml&title=Add+dataset%3A+%5Bdataset_name_in_snake_case%5D). 
+When a participant wants to add a new dataset as part of the hackathon, they will use the issue the [add dataset issue template](https://github.com/bigscience-workshop/lam/issues/new?assignees=&labels=candidate-dataset&template=add_dataset.yml&title=Add+dataset%3A+%5Bdataset_name_in_snake_case%5D). 
 
-When an issue has been created via this form it will have the `candidate-dataset` tag. At this point, one of the organizers should review the dataset to decide whether it is suitable for inclusion in the hackathon/Datasets Hub. 
+When an issue has been created via this form, it will have the `candidate-dataset` tag. At this point, one of the organizers should review the dataset to decide whether it is suitable for inclusion in the hackathon/Datasets Hub. 
 
-To get an overview of issues with the  `candidate-dataset` tag you can use the following filter: https://github.com/bigscience-workshop/lam/issues?q=label%3Acandidate-dataset+is%3Aopen+sort%3Acreated-asc. This will show you all issues with the `candidate-dataset` tag showing the oldest issue first. 
+To get an overview of issues with the  `candidate-dataset` tag, you can use the following filter: https://github.com/bigscience-workshop/lam/issues?q=label%3Acandidate-dataset+is%3Aopen+sort%3Acreated-asc. This will show you all issues with the `candidate-dataset` tag showing the oldest issue first. 
 
 ### Checklist for candidate datasets 
 
-- [ ] The dataset has an open licence 
+This is a basic checklist of things to consider when approving a `candidate-dataset`. If in doubt, ping other organizers and use the GitHub issue for the proposed dataset to ask questions/seek clarity from the proposer of the dataset. 
+
+- [ ] The dataset is not already available via the Hub 
+- [ ] The dataset is not already on the [project board](https://github.com/orgs/bigscience-workshop/projects/8?query=is%3Aopen+sort%3Aupdated-desc) 
+- [ ] The dataset has an open license that allows it to be shared (if unsure ping one of the other organizers)
+- [ ] The dataset has some relation to LAM 
+- [ ] The dataset fits into one of the [categories of data we're looking for](https://github.com/bigscience-workshop/lam/wiki/contribute_data#what-kind-of-data-is-suitable-for-sharing-via-the-hub) 
+- [ ] The complexity of adding the dataset won't be too extreme (for some important/high-impact datasets, we may justify the extra work required) 
 
 
 ## Reviewing uploaded datasets
