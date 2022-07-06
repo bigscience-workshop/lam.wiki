@@ -10,7 +10,10 @@ When an issue has been created via this form it will have the `candidate-dataset
 
 To get an overview of issues with the  `candidate-dataset` tag you can use the following filter: https://github.com/bigscience-workshop/lam/issues?q=label%3Acandidate-dataset+is%3Aopen+sort%3Acreated-asc. This will show you all issues with the `candidate-dataset` tag showing the oldest issue first. 
 
-### Things to consider when reviewing candidate datasets 
+### Checklist for candidate datasets 
+
+- [ ] The dataset has an open licence 
+
 
 ## Reviewing uploaded datasets
 
