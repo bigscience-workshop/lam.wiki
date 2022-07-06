@@ -62,11 +62,21 @@ There are a few main things we want to check when reviewing a dataset. This list
 - [ ] Check that data appears consistent (i.e. there aren't stray file types you wouldn't expect)
 - [ ] Whilst not necessary, if there are many files/large files then compression might make sense using "gzip", "bz2" or "xz" compression. 
 
-### For datasets using dataset scripts (loading external data) 
+### For datasets using dataset loading scripts  
 
-### 
+The things to look out for in datasets using a dataset loading script include many of the same considerations as above. For simple scripts which load from a CSV file, directory, etc. the main things to check are:
 
+- [ ] the script doesn't load too much into memory at once (if avoidable) i.e. prefer a script that loads data from a CSV a line at a time rather than loading a large CSV into memory 
+- [ ] the features make sense
+- [ ] data isn't discarded without reason. Discarding data may sometimes be necessary but it should be justified why for example, a column isn't included in the dataset. 
 
+For more complex datasets the main things we will want to review include:
+
+- [ ] the configurations (if any) make sense
+- [ ] if the script uses an API try and ensure that the script isn't making multiple repeated requests where this can be avoided 
+- [ ] scripts dealing with APIs may also need additional error handling compared to scripts that load 'static' data. 
+
+This list isn't exhaustive. It's suggested that for more complex datasets a few people (or a `datasets` maintainer) are involved in the review. 
 
 
 
