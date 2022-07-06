@@ -35,5 +35,41 @@ Participants can ask for help by commenting `#help-wanted` on their issue. You c
 
 ## Reviewing uploaded datasets
 
+When a participant has finished the work of making a dataset available via the Hub they will use the `#ask-for-review` command to ask for feedback. You can get an overview of issues seeking review sorted by oldest first using this  [filter](https://github.com/bigscience-workshop/lam/issues?q=is%3Aopen+label%3A%22ready+for+review%22+sort%3Acreated-asc). 
+
+If you are available to review a dataset you should assign yourself to it so other organizers know that you are reviewing it.  You can of course ping other organizers to get additional input when reviewing a dataset. 
+
+There are a few main things we want to check when reviewing a dataset. This list may expand as we get more experience during the hackathon of potential issues. 
+
+### General things to check 
+
+
+- [ ] The name of the dataset is descriptive 
+- [ ] The name of the dataset reflects existing names for datasets (to help with SEO for datasets and to make links clearer) 
+- [ ] You are able to load (some) of the data
+    - [ ] Can you load some of the data using `load_dataset('biglam/NAMEOFDATASET')`?
+    - [ ] If the dataset is very large you may load a portion of the data 
+- [ ] The [features](https://huggingface.co/docs/datasets/about_dataset_features) for a dataset make sense. Sometimes this won't be straightforward but we want to try and catch obvious things that could be improved. 
+    - [ ] Labels are stored as [`ClassLabel`](https://huggingface.co/docs/datasets/v2.3.2/en/package_reference/main_classes#datasets.ClassLabel)
+    - [ ] Labels have useful names encoded whenever possible i.e. prefer `positive`, `negative` to `LABEL_0`, `LABEL_1`
+- [ ] Column names are descriptive/easily understood 
+    - [ ] If columns are not easily understood make sure they are documented in the Datacard. 
+
+
+### For datasets that have uploaded the underlying data directly 
+
+- [ ] Check that all of the data appears to be available (comparing against a source if this is easily done)
+- [ ] Check that data appears consistent (i.e. there aren't stray file types you wouldn't expect)
+- [ ] Whilst not necessary, if there are many files/large files then compression might make sense using "gzip", "bz2" or "xz" compression. 
+
+### For datasets using dataset scripts (loading external data) 
+
+### 
+
+
+
+
+
+
 
 
