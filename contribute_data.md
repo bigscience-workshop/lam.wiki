@@ -3,13 +3,13 @@
 For this hackathon, we are adding datasets in two parts:
 
 - suggesting a dataset 
-- making the suggested dataset available via the [Hugging Face Datasets Hub](https://huggingface.co/datasets). 
+- making suggested datasets available via the [Hugging Face Datasets Hub](https://huggingface.co/datasets). 
 
 It is not required to be involved in both parts of this for each dataset. For example, you can suggest a dataset and not add it, or you could make available a dataset you didn't initially suggest. 
 
 ## Suggesting a dataset
 
-The first way in which you can help is to suggest datasets that you think would make a good candidate for inclusion in the Hugging Face Hub.
+The first way in which you can get involved in the hackathon is by suggesting datasets that you think would make a good candidate for inclusion in the Hugging Face Hub.
 
 To do this, the overall steps are: 
 
