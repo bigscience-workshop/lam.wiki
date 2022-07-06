@@ -77,7 +77,7 @@ To add datasets to the LAM org, you will need to become a member:
 
 -   Decide on which dataset you want to work on from the [project board](https://github.com/orgs/bigscience-workshop/projects/8/views/1?query=is%3Aopen+sort%3Aupdated-desc)
 -   If there isn't yet an issue for a dataset you want to add, you should first create an issue for it (see steps above). This is so we can track datasets that are in progress more easily and avoid multiple people working on the same datasets. 
--   Assign yourself to this dataset. This lets other people know you are working on this dataset. You can do this by commenting `#selfassign` in the issue for that dataset. 
+-   Assign yourself to this dataset. This lets other people know you are working on this dataset. You can do this by commenting `#self-assign` in the issue for that dataset. 
 <!--add screenshot-->
 
 ## 3. Make the dataset available via the Hugging Face Hub 
