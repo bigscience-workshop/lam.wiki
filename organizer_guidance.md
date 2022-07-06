@@ -21,8 +21,17 @@ This is a basic checklist of things to consider when approving a `candidate-data
 - [ ] The dataset fits into one of the [categories of data we're looking for](https://github.com/bigscience-workshop/lam/wiki/contribute_data#what-kind-of-data-is-suitable-for-sharing-via-the-hub) 
 - [ ] The complexity of adding the dataset won't be too extreme (for some important/high-impact datasets, we may justify the extra work required) 
 
+### Moving candidate datasets to the project board
+
+Once you are satisfied that a `candidate-dataset` is suitable for inclusion you can move it to the project board by removing the `candidate-dataset` label and assigning the `dataset` label. This will add it to the project board for datasets. 
+
+## How datasets are 'claimed' 
+
+
 
 ## Reviewing uploaded datasets
+
+
 
 - data
 - scripts
