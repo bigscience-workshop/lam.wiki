@@ -91,6 +91,16 @@ The datasets library has support for many file types out of the box. If your dat
 
 You can find further guidance on sharing data in this way in the [datasets documentation](https://huggingface.co/docs/datasets/share)
 
+The steps for this process:
+
+- Make sure you have joined the [biglam organization](https://huggingface.co/biglam) on the Hugging Face Hub
+- Create a repository for the dataset under the [biglam organization](https://huggingface.co/biglam) choosing a name that describes the dataset clearly (usually this will come from the original issue). 
+- Upload the files:
+   - For smaller files, it is often possible to directly upload via the browser interface
+   - For larger files, it is recommended to clone the repository and then use `git-lfs` to upload the files. 
+The steps for doing this are converted more fully in the [docs](https://huggingface.co/docs/datasets/share#upload-your-files) 
+
+
 ### 4(b). Creating a dataset loading script 
 
 There are some situations where you may not want to share files directly inside the Hugging Face Hub. These include:
