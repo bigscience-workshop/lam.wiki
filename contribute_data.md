@@ -89,6 +89,8 @@ adding.
 
 The datasets library has support for many file types out of the box. If your dataset is one of these formats, the easiest way to share this data is to upload the files directly. The supported formats include CSV, JSON, JSON lines, text lines, and Parquet.
 
+You can find further guidance on sharing data in this way in the [datasets documentation](https://huggingface.co/docs/datasets/share)
+
 ### 4(b). Creating a dataset loading script 
 
 There are some situations where you may not want to share files directly inside the Hugging Face Hub. These include:
