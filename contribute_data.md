@@ -62,7 +62,8 @@ You can also contribute to making data available via the Hugging Face Hub. The o
 - make the data available via the Hub. The two main ways of doing this are:
     - directly sharing the files via the Hub 
     - writing a dataset script 
-- closing the issue tracking the addition of that dataset 
+- documenting the dataset 
+- requesting a review of your dataset
 
 The following sections discuss these steps in more detail. 
 
