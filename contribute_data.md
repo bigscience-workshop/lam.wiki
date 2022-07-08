@@ -145,7 +145,7 @@ Please see the [contributing documentation](https://github.com/bigscience-worksh
 
 ### 6. Ask for a review 
 
-Once you have made the dataset you are working on available via the Hub and added some documentation you should ask for a review. You can do this by commenting `#ready-for-review` on your issue. This will flag that you are ready for someone to take a look at your work. 
+Once you have made the dataset you are working on available via the Hub and added some documentation you should ask for a review. You can do this by commenting `#ready-for-review` on your issue. This will flag that you are ready for someone to take a look at your work. It is helpful if you provide a link to your dataset in a comment and also give a brief explanation of any particular choices you made in how you added the dataset. 
 
 ### 7. Promote your newly added dataset 🚀
 
