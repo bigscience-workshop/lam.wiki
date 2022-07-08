@@ -49,12 +49,12 @@ There are a few main things we want to check when reviewing a dataset. This list
 - [ ] You are able to load (some) of the data
     - [ ] Can you load some of the data using `load_dataset('biglam/NAMEOFDATASET')`?
     - [ ] If the dataset is very large you may load a portion of the data 
+- [ ] The datasets viewer displays the dataset preview successfully
 - [ ] The [features](https://huggingface.co/docs/datasets/about_dataset_features) for a dataset make sense. Sometimes this won't be straightforward but we want to try and catch obvious things that could be improved. 
     - [ ] Labels are stored as [`ClassLabel`](https://huggingface.co/docs/datasets/v2.3.2/en/package_reference/main_classes#datasets.ClassLabel)
     - [ ] Labels have useful names encoded whenever possible i.e. prefer `positive`, `negative` to `LABEL_0`, `LABEL_1`
 - [ ] Column names are descriptive/easily understood 
     - [ ] If columns are not easily understood make sure they are documented in the Datacard. 
-
 
 ### For datasets that have uploaded the underlying data directly 
 
@@ -78,8 +78,9 @@ For more complex datasets the main things we will want to review include:
 
 This list isn't exhaustive. It's suggested that for more complex datasets a few people (or a `datasets` maintainer) are involved in the review. 
 
+### Marking as done 
 
-
+Once a dataset has been reviewed and is complete we can close the issue. This will mark the dataset as `done` on the project board. 
 
 
 
