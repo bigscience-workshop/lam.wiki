@@ -51,8 +51,8 @@ One of the organizers will check if this dataset is suitable for sharing and cla
 
 #### Need some inspiration?
 
-If you need some inspiration on where to look for suitable datasets, you can check out this discussion thread which points to some possible
-places you might discover potential datasets for inclusion. <!-- TODO discussion thread link -->
+If you need some inspiration on where to look for suitable datasets, you can check out this [discussion thread](https://github.com/bigscience-workshop/lam/discussions/31) which points to some possible
+places you might discover potential datasets for inclusion. 
 
 ## Making datasets available via the Hugging Face Hub
 
