@@ -44,6 +44,13 @@ It can also be helpful to have data that can be used to evaluate the performance
 
 You don't have to own the data you want to share personally, but it should have an appropriate license that allows for it to be shared. See the license section for more discussion on this. 
 
+## I want to upload a dataset that hasn't been previously shared. How can I do this? 
+
+There are a few options for sharing datasets of this type. You may want to consider first making the dataset available somewhere else before submitting it as a candidate dataset. For example, you may choose to upload your dataset to a repository like [Zenodo](https://zenodo.org/) before submitting it as a candidate dataset. This will ensure you get
+
+- a [DOI](https://en.wikipedia.org/wiki/Digital_object_identifier) for the dataset
+- longer-term preservation guarantees
+
 ## Do you have some examples of LAM datasets in the Hub?
 Yes, see the examples page! As the sprint progresses, you can look at the datasets being added to the [biglam organization](https://huggingface.co/biglam).
 
