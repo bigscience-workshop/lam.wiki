@@ -23,6 +23,8 @@ This is a basic checklist of things to consider when approving a `candidate-data
 
 ### Moving candidate datasets to the project board
 
+When a dataset is added through the [dataset suggestion issue template](https://github.com/bigscience-workshop/lam/issues/new?assignees=&labels=candidate-dataset&template=add_dataset.yml&title=Add+dataset%3A+%5Bdataset_name_in_snake_case%5D) it is first assigned with a `candidate-dataset` label. 
+
 Once you are satisfied that a `candidate-dataset` is suitable for inclusion you can move it to the project board by removing the `candidate-dataset` label and assigning the `dataset` label. This will add it to the project board for datasets. 
 
 ## Assigning datasets to work on
