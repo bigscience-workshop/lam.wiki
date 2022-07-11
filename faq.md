@@ -51,11 +51,16 @@ Yes, see the examples page! As the sprint progresses, you can look at the datase
 
 You can [create a new organization](https://huggingface.co/organizations/new) on the Hub. Once you have created a new organization, you probably want to add some colleagues. See the [docs](https://huggingface.co/docs/hub/security#access-control-in-organizations) for guidance on access controls for your organization. 
 
-To let people know more about your organization, you may also want to write an organization card https://huggingface.co/docs/hub/org-cards#organization-cards). If you are the custodian of a dataset that has been added to the https://huggingface.co/biglam organization as part of the sprint and want to migrate that dataset to your organization, please open an issue on the 'community tab' for that dataset. 
+To let people know more about your organization, you may also want to write an organization card https://huggingface.co/docs/hub/org-cards#organization-cards). 
 
 ## I work for a LAM institution: we already have data hosted elsewhere. Can we still expose our data via the Hugging Face Hub?
 
 Yes, it's possible to use a 'dataset script' to make your dataset available. This dataset script can point to the files hosted in your repository. See [guidance on creating a dataset loading script](https://github.com/bigscience-workshop/lam/wiki/contribute_data#creating-a-dataset-loading-script) for more information on doing this. 
+
+## I am the custodian for a dataset uploaded as part of the hackathon. Can we migrate a dataset to our Hugging Face organization?
+
+If you are the custodian of a dataset that has been added to the https://huggingface.co/biglam organization as part of the sprint and want to migrate that dataset to your organization, please open an issue on the 'community tab' for that dataset. 
+
 
 ## I don't know how to code; can I still contribute?
 
