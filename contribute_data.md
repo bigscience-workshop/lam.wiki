@@ -101,6 +101,16 @@ The steps for this process:
    - For larger files, it is recommended to clone the repository and then use `git-lfs` to upload the files. 
 The steps for doing this are converted more fully in the [docs](https://huggingface.co/docs/datasets/share#upload-your-files) 
 
+#### Video walkthrough 
+
+You can find a video walking through the steps above:
+
+<a href="https://youtu.be/EQJPGYt_vo4">
+<img src="https://user-images.githubusercontent.com/8995957/178262894-9497db84-fd7c-46e4-9fe9-65edd52133cc.jpg" width="400">
+</a>
+
+
+
 
 ### 4(b). Creating a dataset loading script 
 
