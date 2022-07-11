@@ -8,7 +8,9 @@ To join the hackathon, start by introducing yourself on our GitHub discussion bo
 
 Once you have said hi on the discussion boards you should request to join [BigLAM Hugging Face organization](https://huggingface.co/biglam). 
 
-For guidance, please check out the [Wiki](https://github.com/bigscience-workshop/lam/wiki/). 
+Refer to the [contribute data](https://github.com/bigscience-workshop/lam/wiki/contribute_data) wiki page on the process for suggesting or adding datasets. 
+
+The [contribute documentation](https://github.com/bigscience-workshop/lam/wiki/contribute_documentation) page provides suggestions on how you can contribute documentation as part of the hackathon.  
 
 If you have questions:
 
