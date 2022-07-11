@@ -50,6 +50,9 @@ There are a few main things we want to check when reviewing a dataset. This list
     - [ ] Can you load some of the data using `load_dataset('biglam/NAMEOFDATASET')`?
     - [ ] If the dataset is very large you may load a portion of the data 
 - [ ] The datasets viewer displays the dataset preview successfully
+
+> **Note**  the preview will only work if either the dataset is streamable or if [the repo contains dataset_infos.json file + this file contains the sizes for each split + only for the splits whose size is lower than 100 MB]; in the future it will work for all datasets independently of their size and whether they are streamable or not, but this is not yet supported. You should therefore not take a failure for the preview to load as an indication that the dataset has an issue, however, if the preview works this is a good sign that the script does load data successfully. 
+
 - [ ] The [features](https://huggingface.co/docs/datasets/about_dataset_features) for a dataset make sense. Sometimes this won't be straightforward but we want to try and catch obvious things that could be improved. 
     - [ ] Labels are stored as [`ClassLabel`](https://huggingface.co/docs/datasets/v2.3.2/en/package_reference/main_classes#datasets.ClassLabel)
     - [ ] Labels have useful names encoded whenever possible i.e. prefer `positive`, `negative` to `LABEL_0`, `LABEL_1`
