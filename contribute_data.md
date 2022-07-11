@@ -105,7 +105,10 @@ The steps for this process:
 - Create a repository for the dataset under the [biglam organization](https://huggingface.co/biglam) choosing a name that describes the dataset clearly (usually this will come from the original issue). 
 - Upload the files:
    - For smaller files, it is often possible to directly upload via the browser interface
-   - For larger files, it is recommended to clone the repository and then use `git-lfs` to upload the files. 
+   - For larger files, it is recommended to clone the repository and then use `git-lfs` to upload the files.
+   - You should consider compressing files before upload, particularly if they are very large. For example `*json.gz` rather than `.json`
+   - If you have many files you may also want to compress them inside a Zip directory. Zip has the advantage that it support random access so it's possible for the datasets library to directly stream from zipped archives. 
+
 The steps for doing this are converted more fully in the [docs](https://huggingface.co/docs/datasets/share#upload-your-files) 
 
 #### Video walkthrough 
