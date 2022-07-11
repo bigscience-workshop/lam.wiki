@@ -47,7 +47,14 @@ This issue template includes a basic form that captures some important informati
 <img width="962" alt="Screenshot 2022-07-01 at 16 48 01" src="https://user-images.githubusercontent.com/8995957/176927850-7a0ee584-7557-496b-861d-8464425f1d2b.png">
 
 When you submit a candidate dataset through this issue template, it will be assigned the tag `candidate-dataset.`. 
-One of the organizers will check if this dataset is suitable for sharing and clarify any issues before moving it to the project board we use to track datasets that we want to make available via the Hub. 
+
+### When does the dataset get added to the project board? 
+
+We are tracking progress in adding new datasets via a [project board](https://github.com/orgs/bigscience-workshop/projects/8/views/1?query=is%3Aopen+sort%3Aupdated-desc) 
+
+<img width="1305" alt="Screenshot 2022-07-11 at 15 08 22" src="https://user-images.githubusercontent.com/8995957/178283631-50d5ec9d-6edd-4ac0-8e1e-838ae648c6e1.png">
+
+Before we move your suggest dataset to this project board one of the organizers will check if this dataset is suitable for sharing and clarify any issues. Once this is done it will be moved to the project board.
 
 #### Need some inspiration?
 
