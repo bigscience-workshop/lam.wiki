@@ -80,7 +80,7 @@ This list isn't exhaustive. It's suggested that for more complex datasets a few 
 
 ### Marking as done 
 
-Once a dataset has been reviewed and is complete we can close the issue. This will mark the dataset as `done` on the project board. 
+Once a dataset has been reviewed and is complete we can close the issue. This will mark the dataset as `done` on the project board. At the same time, you should remove your assignment from that issue so it is clearer who worked on adding that dataset.  
 
 
 
