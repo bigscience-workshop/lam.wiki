@@ -64,9 +64,11 @@ If you are the custodian of a dataset that has been added to the https://hugging
 
 ## I don't know how to code; can I still contribute?
 
-Yes! There are many valuable ways of contributing that don't require you to be able to code. In particular, you can make a valuable contribution by helping: 
-- Identify potential datasets 
-- Documenting datasets 
+Yes! There are many valuable ways of contributing that don't require you to be able to code. For many adding many datasets, you won't need to know any Python. You may benefit from knowing some Git and being familiar with working on the command line. 
+
+You can also make a valuable contribution by helping: 
+- Identify and [suggesting potential datasets](https://github.com/bigscience-workshop/lam/wiki/contribute_data#suggesting-a-dataset)
+- [Documenting datasets](https://github.com/bigscience-workshop/lam/wiki/contribute_documentation) 
 
 ## I'm a bit stuck with something; can I get some help?
 
