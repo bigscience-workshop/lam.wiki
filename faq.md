@@ -1,6 +1,6 @@
 # FAQs
 
-Below we try and address some questions you might have. If there is a question that isn't covered below, please feel free to ask in the [discussions](https://github.com/bigscience-workshop/lam/discussions) forum 🤗
+Below we address some questions you might have. If there is a question that isn't covered below, please feel free to ask in the [discussions](https://github.com/bigscience-workshop/lam/discussions) forum 🤗
 
 ## What is the datasets Hub?
 
@@ -49,7 +49,7 @@ Yes, see the examples page! As the sprint progresses, you can look at the datase
 
 ## I work for a LAM institution: can we create an organization to host our data under?
 
-YOu can [create a new organization](https://huggingface.co/organizations/new) on the Hub. Once you have created a new organization, you probably want to add some colleagues. See the [docs](https://huggingface.co/docs/hub/security#access-control-in-organizations) for guidance on access controls for your organization. 
+You can [create a new organization](https://huggingface.co/organizations/new) on the Hub. Once you have created a new organization, you probably want to add some colleagues. See the [docs](https://huggingface.co/docs/hub/security#access-control-in-organizations) for guidance on access controls for your organization. 
 
 To let people know more about your organization, you may also want to write an organization card https://huggingface.co/docs/hub/org-cards#organization-cards). If you are the custodian of a dataset that has been added to the https://huggingface.co/biglam organization as part of the sprint and want to migrate that dataset to your organization, please open an issue on the 'community tab' for that dataset. 
 
