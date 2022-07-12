@@ -101,15 +101,16 @@ You can find further guidance on sharing data in this way in the [datasets docum
 
 The steps for this process:
 
-- Make sure you have joined the [biglam organization](https://huggingface.co/biglam) on the Hugging Face Hub
-- Create a repository for the dataset under the [biglam organization](https://huggingface.co/biglam) choosing a name that describes the dataset clearly (usually this will come from the original issue). 
-- Upload the files:
+1. Make sure you have joined the [biglam organization](https://huggingface.co/biglam) on the Hugging Face Hub
+1. Create a repository for the dataset under the [biglam organization](https://huggingface.co/biglam) choosing a name that describes the dataset clearly (usually this will come from the original issue). 
+1. Upload the files:
    - For smaller files, it is often possible to directly upload via the browser interface
    - For larger files, it is recommended to clone the repository and then use `git-lfs` to upload the files.
    - You should consider compressing files before upload, particularly if they are very large. For example `*json.gz` rather than `.json`
-   - If you have many files you may also want to compress them inside a Zip directory. Zip has the advantage that it support random access so it's possible for the datasets library to directly stream from zipped archives. 
+   - If you have many files you may also want to compress them inside a Zip directory. Zip has the advantage that it supports random access so it's possible for the datasets library to directly stream from zipped archives. 
+1. Once you have uploaded your dataset to the hub, it's a good idea to test that everything loads correctly
 
-The steps for doing this are converted more fully in the [docs](https://huggingface.co/docs/datasets/share#upload-your-files) 
+The steps for doing this are covered more fully in the [docs](https://huggingface.co/docs/datasets/share#upload-your-files) 
 
 #### Video walkthrough 
 
@@ -134,11 +135,15 @@ Writing a dataset script is outlined in the datasets library [documentation](htt
 
 The steps for doing this are as follows: 
 
-1. Make sure you have joined the [biglam organization](https://huggingface.co/biglam) on the Hugging Face Hub 
-2. Create your data loading script. It is usually easier to develop this on a local machine so you can test the script as you work on it. 
-3. Once you have a script ready, create a repository for that script. Try and choose a descriptive name for the dataset. If there is an existing dataset name, it makes sense to match closely to the existing name
-4. Upload your dataset script to the repository you just created. You should make sure you name the dataset script the same name as the repository you created. This is so that the datasets library will correctly load data from this repository. For example, if you have a repository `biglam/metadata_quality`, you should name the dataset loading script `metadata_quality.py` 
-5. Once you have uploaded your dataset to the hub, it's a good idea to test that everything loads correctly 
+1. Make sure you have joined the [biglam organization](https://huggingface.co/biglam) on the Hugging Face Hub
+1. Create a repository for the dataset under the [biglam organization](https://huggingface.co/biglam) choosing a name that describes the dataset clearly (usually this will come from the original issue). 
+1. Create your data loading script. It is usually easier to develop this on a local machine so you can test the script as you work on it. You should make sure you name the dataset script the same name as the repository you created. This is so that the datasets library will correctly load data from this repository. For example, if you have a repository `biglam/metadata_quality`, you should name the dataset loading script `metadata_quality.py`
+1. Upload your dataset script to the repository you just created:
+   - You can directly upload the script via the browser interface
+   - You can also clone the repository and then use `git push`
+1. Once you have uploaded your dataset to the hub, it's a good idea to test that everything loads correctly 
+
+The steps for doing this are covered more fully in the docs: [Create a dataset loading script](https://huggingface.co/docs/datasets/dataset_script)
 
 It can also be helpful to look at other scripts to understand better how to structure your dataset script. Some examples are listed below:
 
