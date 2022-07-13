@@ -2,6 +2,11 @@
 
 Below we address some questions you might have. If there is a question that isn't covered below, please feel free to ask in the [discussions](https://github.com/bigscience-workshop/lam/discussions) forum 🤗
 
+## What is Hugging Face 
+
+Hugging Face is an open-source company focused on democratizing good machine learning. They are the creators of a number of popular open-source libraries including [transformers](https://github.com/huggingface/transformers/) a machine learning library and [datasets](https://github.com/huggingface/datasets) a library providing "one-line dataloaders for many public datasets" and efficient data pre-processing. They also host a model and datasets hub which makes over 50,000 models and 8,000 datasets available for easy reuse. 
+
+
 ## What is the datasets Hub?
 
 > The Hugging Face Hub is a platform with over 50K models, 5K datasets, and 5K demos in which people can easily collaborate in their ML workflows. The Hub works as a central place where anyone can share, explore, discover, and experiment with open-source Machine Learning.
