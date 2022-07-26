@@ -73,6 +73,20 @@ Yes, it's possible to use a 'dataset script' to make your dataset available. Thi
 
 If you are the custodian of a dataset that has been added to the https://huggingface.co/biglam organization as part of the sprint and want to migrate that dataset to your organization, please open an issue on the 'community tab' for that dataset. 
 
+## I work for a LAM institution is there any information we can provide to make our data more useful/usable for this kind of work?
+
+Yes! Some of this information will be easy to provide whilst others will be more challenging. Some fundamental things that can are important to document:
+
+- The license under which the data is shared. Whilst making a dataset 'open' by making it publicly accessible/downloadable on the web is important, many people will not want to work without a license telling people what they can and can't do with the data.
+- Use a standard license: unless you have a very good reason to create a bespoke licenses, it is better to use an existing licence. [Creative Commons](https://creativecommons.org/about/cclicenses/) offer a range of licenses which allow you to share datasets under different conditions. [Creative Commons](https://creativecommons.org/about/cclicenses/) licenses have been tested in [court](https://creativecommons.org/tag/court-case/).
+
+Beyond this, there are many things you could consider documenting about your data. When we add data to the Hub, we aim to complete Dataset Cards for that dataset. Dataset cards help potential data users understand the limitations and biases in your data. [Datasheets for Datasets](https://arxiv.org/abs/1803.09010) offers some more background on data cards.
+
+One way to approach your documentation is to read through the guidance [Dataset Card Creation Guide](https://github.com/huggingface/datasets/blob/main/templates/README_guide.md) and think about whether someone working with your dataset could find out this information.
+
+It is also helpful to think about aspects of the data and the collections from which they were drawn, which may be known to (some) staff working in your institution but may not be evident from looking at the data. For example, many institutions will exclude some items from mass digitization efforts. This could be because of copyright, size, damage to the item, or for some other reason(s). These factors may not be evident to an external user of this dataset. Trying to document this internal knowledge could be very helpful for people to understand how to approach your dataset.
+
+One final important consideration is if your data has particular biases that people should be aware of. The fact that data has bias doesn't necessarily mean it shouldn't be shared, but it is essential to convey this to potential users, especially as machine learning models trained on this data has the potential to proliferate these biases. People who work with data often talk about data 'bias'. In this context, 'bias' refers to how data can reflect decisions about what was included or excluded or the context in which items were described or labelled. 
 
 ## I don't know how to code; can I still contribute?
 
